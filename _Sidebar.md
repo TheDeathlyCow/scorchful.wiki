@@ -1,26 +1,26 @@
-# Survival
+#### Survival
 
 * [Temperature Basics](./survival/Temperature-Basics)
 * [Sandstorms](./survival/Sandstorms)
 
-# Items
+#### Items
 
 * [Water Skin](./items/Water-Skin)
 * [Bottle of Cactus Juice](./items/Bottle-of-Cactus-Juice)
 * [Turtle-Armor](./items/Turtle-Armor)
 * [Sun Hat](./items/Sun-Hat)
 
-# Blocks
+#### Blocks
 
 * [Nether Lillies](./blocks/Nether-Lillies)
 * [Sand Pile](./blocks/Sand-Pile)
 * [Sand Cauldrons](./blocks/Sand-Cauldrons)
 
-# Structures
+#### Structures
 
 * [Warped Lily Farm](./structures/Warped-Lily-Farm)
 
-# Config
+#### Config
 
 * [Config file](./config/Config-File)
 * [Datapack Tags](./config/Tags)
