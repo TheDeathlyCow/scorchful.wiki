@@ -1,6 +1,6 @@
 # Survival
 
-* [Temperature Basics](./survival/Temperature-Basics): The basics of how Temperature works with Scorchful, and how to not die.
+* [Temperature Basics](./survival/Temperature-Basics)
 * [Sandstorms](./survival/Sandstorms)
 
 # Items
@@ -24,5 +24,5 @@
 
 * [Config file](./config/Config-File)
 * [Datapack Tags](./config/Tags)
-* [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Scorchful uses. For the effects that are actually in Scorchful see [Temperature Basics](./survival/Temperature-Basics).
+* [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki)
 * [Sound Temperature Effect](./config/Sound-Temperature-Effect)
