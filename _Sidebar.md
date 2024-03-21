@@ -4,29 +4,29 @@
 
 ## Survival
 
-* [Temperature Basics](./survival/Temperature-Basics)
-* [Sandstorms](./survival/Sandstorms)
+* [Temperature Basics](./Temperature-Basics)
+* [Sandstorms](./Sandstorms)
 
 ## Items
 
-* [Water Skin](./items/Water-Skin)
-* [Bottle of Cactus Juice](./items/Bottle-of-Cactus-Juice)
-* [Turtle-Armor](./items/Turtle-Armor)
-* [Sun Hat](./items/Sun-Hat)
+* [Water Skin](./Water-Skin)
+* [Bottle of Cactus Juice](./Bottle-of-Cactus-Juice)
+* [Turtle-Armor](./Turtle-Armor)
+* [Sun Hat](./Sun-Hat)
 
 ## Blocks
 
-* [Nether Lillies](./blocks/Nether-Lillies)
-* [Sand Pile](./blocks/Sand-Pile)
-* [Sand Cauldrons](./blocks/Sand-Cauldrons)
+* [Nether Lillies](./Nether-Lillies)
+* [Sand Pile](./Sand-Pile)
+* [Sand Cauldrons](./Sand-Cauldrons)
 
 ## Structures
 
-* [Warped Lily Farm](./structures/Warped-Lily-Farm)
+* [Warped Lily Farm](./Warped-Lily-Farm)
 
 ## Config
 
-* [Config file](./config/Config-File)
-* [Datapack Tags](./config/Tags)
+* [Config file](./Config-File)
+* [Datapack Tags](./Tags)
 * [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki)
-* [Sound Temperature Effect](./config/Sound-Temperature-Effect)
+* [Sound Temperature Effect](./Sound-Temperature-Effect)
