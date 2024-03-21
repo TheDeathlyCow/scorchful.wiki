@@ -1,14 +1,18 @@
 
 
-Scorchful expands on the freezing temperature system in [Frostiful](https://github.com/TheDeathlyCow/frostiful) with warm temperatures and overheating. Frostiful is itself an expansion of Powder Snow freezing; so internally temperature in Scorchful is very similar to Powder Snow. 
+Scorchful expands on the freezing temperature system in [Frostiful](https://github.com/TheDeathlyCow/frostiful) with warm temperatures and overheating. Frostiful is itself an expansion of Powder Snow freezing; so internally temperature in Scorchful is very similar to Powder Snow. It uses an integer point system where 0 is the minimum temperature and 6,300 is the maximum. 6,300 was chosen as it is a suitably high multiple of 140 - the vanilla maximum freezing ticks value for Powder Snow.
 
 Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become enguled, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
+
+
 
 [[/images/burning_hearts.png]]
 <center>The temperature bar just over half of max temperature.</center>
 
 [[/images/engulfed_hearts.png]]
 <center>A full temperature bar.</center>
+
+
 
 There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, an [active heating](#other-heat-sources) from combat activities like fire and fire charges. Passive heating is primarily soured from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
 
@@ -45,7 +49,13 @@ These two sources are *not* additive, only the max of the two will be taken. The
 
 ## Wetness
 
-Swimming in water, standing out in the rain, being hit with a Splash Potion, and stepping on a [Crimson Lily](./Nether-Lillies) are all ways you can increase your wetness.
+Swimming in water, standing out in the rain, being hit with a Splash Potion, and stepping on a [Crimson Lily](./Nether-Lillies) are all ways you can increase your wetness. Wetness also works on a similar point scale to temperature, with a minimum of 0 and a maximum of 600. 
+
+Swimming in water and standing in rain both increase wetness by 1 point per tick. Going underwater or being soaked by a Crimson Lily fully soaks the player by immediately setting their wetness to the full amount (600). Being hit by a Splash Potion increase it by half of the maximum (300). 
+
+When wetness is not increased, then wetness will instead *decrease* by 1 point per tick. The amount it decreases by is increased by standing near light sources or being on fire.
+
+When you are both warm and wet, then the water will take 6 points of heat from you each tick. This amount is decreased to just 1 point per tick in humid biomes, which is defined by biomes with the tag `scorchful:humid_biomes`. Humid biomes include Jungles, Swamps, Lush Caves, Oceans, and Rivers. This simulates the effect of high [wet bulb temperatures](https://en.wikipedia.org/wiki/Wet-bulb_temperature). 
 
 # Thirst
 
