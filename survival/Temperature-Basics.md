@@ -4,10 +4,10 @@ Scorchful expands on the freezing temperature system in [Frostiful](https://gith
 
 Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become enguled, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
 
-![](./burning_hearts.png)
+[[/images/burning_hearts.png]]
 <center>The temperature bar just over half of max temperature.</center>
 
-![](./engulfed_hearts.png)
+[[/images/engulfed_hearts.png]]
 <center>A full temperature bar.</center>
 
 There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, an [active heating](#other-heat-sources) from combat activities like fire and fire charges. Passive heating is primarily soured from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
