@@ -2,6 +2,14 @@
 
 Scorchful expands on the freezing temperature system in [Frostiful](https://github.com/TheDeathlyCow/frostiful) with warm temperatures and overheating. Frostiful is itself an expansion of Powder Snow freezing; so internally temperature in Scorchful is very similar to Powder Snow. 
 
+Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become enguled, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
+
+![](./images/burning_hearts.png)
+<center>The temperature bar just over half of max temperature.</center>
+
+![](./images/engulfed_hearts.png)
+<center>A full temperature bar.</center>
+
 There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, an [active heating](#other-heat-sources) from combat activities like fire and fire charges. Passive heating is primarily soured from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
 
 As you get hotter, you will face negative [effects](#temperature-effects) such as slowness, mining fatigue, hunger, and eventually overheating damage.  
@@ -23,7 +31,21 @@ Temperature is based on the `temperature` field of a [custom biome](https://mine
 Biomes that belong to the tag `scorchful:scorching_biomes` are considered to be Scorching biomes and provide an additional +1 temperature point per tick during the day (for a total of +2 temperature per tick, equivalent to being ~40°C). This includes only Desert and Badlands.
 
 
+## The Nether
+
+In The Nether, due to the lack of Sun, the passive heating system is a little different. Heat is sourced from the Lava Ocean and from artificial light.
+
+Being close to the Lava Ocean now provides up to +3 temperature points per tick (equivalent to +50C), however this drops off by 1 point every 5 blocks you move up from y = 30. 
+
+Similarly, block light can provide up to +3 temperature points per tick from a maximum light source. This drops off 1 point for every 4 blocks you move away from the light source (using Manhattan distance). 
+
+These two sources are *not* additive, only the max of the two will be taken. The player can only ever get a maximum of +3 temperature per tick in The Nether.
+
 # Cooling
+
+## Wetness
+
+Swimming in water, standing out in the rain, being hit with a Splash Potion, and stepping on a [Crimson Lily](../blocks/Nether-Lillies.md) are all ways you can increase your wetness.
 
 # Thirst
 
