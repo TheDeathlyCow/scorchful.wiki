@@ -45,7 +45,7 @@ These two sources are *not* additive, only the max of the two will be taken. The
 
 ## Wetness
 
-Swimming in water, standing out in the rain, being hit with a Splash Potion, and stepping on a [Crimson Lily](../blocks/Nether-Lillies.md) are all ways you can increase your wetness.
+Swimming in water, standing out in the rain, being hit with a Splash Potion, and stepping on a [Crimson Lily](./Nether-Lillies) are all ways you can increase your wetness.
 
 # Thirst
 
