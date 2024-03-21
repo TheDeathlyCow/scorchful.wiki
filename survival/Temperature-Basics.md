@@ -4,10 +4,10 @@ Scorchful expands on the freezing temperature system in [Frostiful](https://gith
 
 Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become enguled, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
 
-[[/images/burning_hearts.png]]
+[[/images/burning_hearts.png]]<br/>
 *The temperature bar just over half of max temperature.*
 
-[[/images/engulfed_hearts.png]]
+[[/images/engulfed_hearts.png]]<br/>
 *A full temperature bar.*
 
 <br/>
