@@ -11,15 +11,15 @@ To counteract heat, you need to cool off. Cooling can come from a few sources, b
 Another way to get wet is by [Sweating](#sweating). When you drink water, you gain the ability to lose that water to sweat. This allows you to carry water to places it cannot normally be placed, like The Nether. 
 
 
-| Table of Contents                                  |
-| -------------------------------------------------- |
-| [Temperature Display](#temperature-display-on-hud) |
-| [Passive Heating / Exposure](#passive-heating)     |
-| [Cooling](#cooling)                                |
-| [Thirst and Sweating](#sweating)                   |
-| [Temperature Effects](#temperature-effects)        |
-| [Armor](#armor)                                    |
-| [Other heat sources](#other-heat-sources)          |
+| Table of Contents                                                 |
+| ----------------------------------------------------------------- |
+| [Temperature Display](#temperature-display-on-hud)                |
+| [Passive Heating / Exposure](#passive-heating)                    |
+| [Cooling](#cooling)                                               |
+| [Thirst and Sweating](#sweating)                                  |
+| [Temperature Effects](#temperature-effects)                       |
+| [Armor](#armor)                                                   |
+| [Other heat and cooling sources](#other-heat-and-cooling-sources) |
 
 # Temperature Display on HUD
 
@@ -43,7 +43,7 @@ Biomes with a temperature over `0.95`, or that belong to the tag `scorchful:warm
 
 Temperature is based on the `temperature` field of a [custom biome](https://minecraft.wiki/w/Custom_biome). This is the temperature used for snow and grass colour, not the temperature used for noise generation.
 
-Biomes that belong to the tag `scorchful:scorching_biomes` are considered to be Scorching biomes and provide an additional +1 temperature point per tick during the day (for a total of +2 temperature per tick, equivalent to being ~40°C). This includes only Desert and Badlands.
+Biomes that belong to the tag `scorchful:scorching_biomes` are considered to be Scorching biomes and provide an additional +1 temperature point per tick during the day (for a total of +2 temperature per tick, equivalent to being ~40°C). This includes only Desert and Badlands. This effect is cancelled if the player is wearing a [Sun Hat](./Sun-Hat).
 
 
 ## The Nether
@@ -66,6 +66,8 @@ When wetness is not increased, then wetness will instead *decrease* by 1 point p
 
 When you are both warm and wet, then the water will take 6 points of heat from you each tick. This amount is decreased to just 1 point per tick in humid biomes, which is defined by biomes with the tag `scorchful:humid_biomes`. Humid biomes include Jungles, Swamps, Lush Caves, Oceans, and Rivers. This simulates the effect of high [wet bulb temperatures](https://en.wikipedia.org/wiki/Wet-bulb_temperature). 
 
+If the player is wearing armor enchanted with [Rehydration](./Rehydration), then some of the water lost to cooling in this way will be recycled as thirst.
+
 # Sweating
 
 An alternative to swimming, you can also drink water and sweat as a means of getting wet. You can get water from some foods, and also from [Potions](https://minecraft.wiki/w/Potion), [Water Skins](./Water-Skin), and [Cactus Juice](./Bottle-of-Cactus-Juice).
@@ -74,6 +76,7 @@ Internally, by water is also sorted on a point system from 0 to 600. However, wh
 
 Different foods and drinks provide different amounts of water. Datapacks can configure how much water a food or drink item provides with the item tags `scorchful:is_refreshing`, `scorchful:is_sustaining`, and `scorchful:is_hydrating`. By default these items provide 60, 120, and 300 body water points repectively. 
 
+**NOTE:** If Dehydration is installed, this system is replaced with theirs. See the [Mod Integrations](./Mod-Integrations) page for more details. 
 
 <details>
 <summary><b>List of food and drink items that provide water by default in Scorchful</b></summary>
@@ -163,6 +166,10 @@ For an explanation of how Heat Resistance works internally, see the [Thermoo Wik
 </details>
 
 
+# Other Heat and Cooling Sources
 
-# Other Heat Sources
-
+* Fire: Being on fire adds 24 heat per tick without [Fire Resistance](https://minecraft.wiki/w/Fire_Resistance), and 6 heat per tick with Fire Resistance. 
+* Fire balls: Fire balls (e.g. from Blazes and Ghasts) instantly add 1000 heat when they damage you. 
+* Powder Snow: Powder Snow *removes* 24 heat per tick when you're temperature is above 0. If Frostiful is *not* installed, this will also prevent Freezing Ticks from being applied until your temperature reaches 0.
+* Standing on heavy ice: Standing on 'heavy ice', like Blue Ice and Packed Ice, removes 12 heat per tick, but only when the player is warm.
+* [Rehydration](./Rehydration) is an enchantment that can recycle water lost to cooling. 

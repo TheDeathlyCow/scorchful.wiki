@@ -30,3 +30,4 @@
 * [Datapack Tags](./Tags)
 * [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki)
 * [Sound Temperature Effect](./Sound-Temperature-Effect)
+* [Mod Integrations](./Mod-Integrations.md)

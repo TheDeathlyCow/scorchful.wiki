@@ -15,6 +15,7 @@ This wiki is still a WIP. For now, please direct any questions to Discord: https
 * [Bottle of Cactus Juice](./Bottle-of-Cactus-Juice)*
 * [Turtle-Armor](./Turtle-Armor)*
 * [Sun Hat](./Sun-Hat)*
+* [Rehydration Enchantment](./Rehydration)*
 
 ## 🧊 Blocks
 
@@ -30,8 +31,9 @@ This wiki is still a WIP. For now, please direct any questions to Discord: https
 
 * [Config file](./Config-File)*
 * [Datapack Tags](./Tags)*
-* [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Scorchful uses. For the effects that are actually in Scorchful see [Temperature Basics](./Temperature-Basics).
+* [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Scorchful uses. For the effects that are actually in Scorchful see [Temperature Basics](./Temperature-Basics#temperature-effects).
 * [Sound Temperature Effect](./Sound-Temperature-Effect)*
+* [Mod Integrations](./Mod-Integrations.md)*: A summary of the integrations provided by Scorchful
 
 
 \* This page is not yet started
