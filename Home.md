@@ -4,29 +4,29 @@ This wiki is still a WIP. For now, please direct any questions to Discord: https
 
 # For Players
 
-## Survival
+## 🌡️ Survival
 
 * [Temperature Basics](./Temperature-Basics)^: The basics of how Temperature works with Scorchful, and how to not die.
 * [Sandstorms](./Sandstorms)*
 
-## Items
+## 🎒 Items
 
 * [Water Skin](./Water-Skin)*
 * [Bottle of Cactus Juice](./Bottle-of-Cactus-Juice)*
 * [Turtle-Armor](./Turtle-Armor)*
 * [Sun Hat](./Sun-Hat)*
 
-## Blocks
+## 🧊 Blocks
 
 * [Nether Lillies](./Nether-Lillies)*
 * [Sand Pile](./Sand-Pile)*
 * [Sand Cauldrons](./Sand-Cauldrons)*
 
-## Structures
+## 🏰 Structures
 
 * [Warped Lily Farm](./Warped-Lily-Farm)*
 
-# For Mod Pack makers and developers
+# ⚙️ For Mod Pack makers and developers
 
 * [Config file](./Config-File)*
 * [Datapack Tags](./Tags)*
