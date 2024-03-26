@@ -4,7 +4,7 @@
 
 ## 🌡️ Survival
 
-* ⭐ [Temperature Basics](./Temperature-Basics)
+* [Temperature Basics](./Temperature-Basics) ⭐
 * [Sandstorms](./Sandstorms)
 
 ## 🎒 Items
