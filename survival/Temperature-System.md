@@ -167,8 +167,8 @@ For an explanation of how Heat Resistance works internally, see the [Thermoo Wik
 
 # Other Heat and Cooling Sources
 
-* Fire: Being on fire adds 24 heat per tick without [Fire Resistance](https://minecraft.wiki/w/Fire_Resistance), and 6 heat per tick with Fire Resistance. 
-* Fire balls: Fire balls (e.g. from Blazes and Ghasts) instantly add 1000 heat when they damage you. 
-* Powder Snow: Powder Snow *removes* 24 heat per tick when you're temperature is above 0. If Frostiful is *not* installed, this will also prevent Freezing Ticks from being applied until your temperature reaches 0.
-* Standing on heavy ice: Standing on 'heavy ice', like Blue Ice and Packed Ice, removes 12 heat per tick, but only when the player is warm.
-* [Rehydration](./Rehydration) is an enchantment that can recycle water lost to cooling. 
+* **Fire**: Being on fire adds 24 heat per tick without [Fire Resistance](https://minecraft.wiki/w/Fire_Resistance), and 6 heat per tick with Fire Resistance. 
+* **Fire balls**: Fire balls (e.g. from Blazes and Ghasts) instantly add 1000 heat when they damage you. 
+* **Powder Snow**: Powder Snow *removes* 24 heat per tick when you're temperature is above 0. If Frostiful is *not* installed, this will also prevent Freezing Ticks from being applied until your temperature reaches 0.
+* **Standing on heavy ice**: Standing on 'heavy ice', like Blue Ice and Packed Ice, removes 12 heat per tick, but only when the player is warm.
+* [**Rehydration**](./Rehydration): An armor enchantment that can recycle water lost to cooling in order to provide even more cooling. 
