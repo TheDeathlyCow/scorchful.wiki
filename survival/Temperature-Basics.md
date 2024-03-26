@@ -2,6 +2,27 @@
 
 Scorchful expands on the freezing temperature system in [Frostiful](https://github.com/TheDeathlyCow/frostiful) with warm temperatures and overheating. Frostiful is itself an expansion of Powder Snow freezing; so internally temperature in Scorchful is very similar to Powder Snow. It uses an integer point system where 0 is the minimum temperature and 6,300 is the maximum. 6,300 was chosen as it is a suitably high multiple of 140 - the vanilla maximum freezing ticks value for Powder Snow.
 
+There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, an [active heating](#other-heat-sources) from combat activities like fire and fire charges. Passive heating is primarily soured from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
+
+As you get hotter, you will face negative [effects](#temperature-effects) such as slowness, mining fatigue, hunger, and eventually overheating damage.  
+
+To counteract heat, you need to cool off. Cooling can come from a few sources, but the primary source is from [wetness](#cooling). Standing out in the rain, swimming in water, or splashing yourself with a splash potion are all ways you can directly get wet. 
+
+Another way to get wet is by [Sweating](#sweating). When you drink water, you gain the ability to lose that water to sweat. This allows you to carry water to places it cannot normally be placed, like The Nether. 
+
+
+| Table of Contents                                  |
+| -------------------------------------------------- |
+| [Temperature Display](#temperature-display-on-hud) |
+| [Passive Heating / Exposure](#passive-heating)     |
+| [Cooling](#cooling)                                |
+| [Thirst and Sweating](#sweating)                   |
+| [Temperature Effects](#temperature-effects)        |
+| [Armor](#armor)                                    |
+| [Other heat sources](#other-heat-sources)          |
+
+# Temperature Display on HUD
+
 Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become enguled, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
 
 [[/images/burning_hearts.png]]<br/>
@@ -11,14 +32,6 @@ Your body temperature is displayed as a burning heart overlay on your health bar
 *A full temperature bar.*
 
 <br/>
-
-There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, an [active heating](#other-heat-sources) from combat activities like fire and fire charges. Passive heating is primarily soured from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
-
-As you get hotter, you will face negative [effects](#temperature-effects) such as slowness, mining fatigue, hunger, and eventually overheating damage.  
-
-To counteract heat, you need to cool off. Cooling can come from a few sources, but the primary source is from [wetness](#cooling). Standing out in the rain, swimming in water, or splashing yourself with a splash potion are all ways you can directly get wet. 
-
-Another way to get wet is by [Sweating](#thirst). When you drink water, you gain the ability to lose that water to sweat. This allows you to carry water to places it cannot normally be placed, like The Nether. 
 
 # Passive Heating 
 
@@ -35,7 +48,7 @@ Biomes that belong to the tag `scorchful:scorching_biomes` are considered to be 
 
 ## The Nether
 
-In The Nether, due to the lack of Sun, the passive heating system is a little different. Heat is sourced from the Lava Ocean and from artificial light.
+In The Nether, due to the lack of Sun, the passive heating system is a little different: heat is instead sourced from the Lava Ocean and from artificial light.
 
 Being close to the Lava Ocean now provides up to +3 temperature points per tick (equivalent to +50C), however this drops off by 1 point every 5 blocks you move up from y = 30. 
 
@@ -45,8 +58,6 @@ These two sources are *not* additive, only the max of the two will be taken. The
 
 # Cooling
 
-## Wetness
-
 Swimming in water, standing out in the rain, being hit with a Splash Potion, and stepping on a [Crimson Lily](./Nether-Lillies) are all ways you can increase your wetness. Wetness also works on a similar point scale to temperature, with a minimum of 0 and a maximum of 600. 
 
 Swimming in water and standing in rain both increase wetness by 1 point per tick. Going underwater or being soaked by a Crimson Lily fully soaks the player by immediately setting their wetness to the full amount (600). Being hit by a Splash Potion increase it by half of the maximum (300). 
@@ -55,9 +66,69 @@ When wetness is not increased, then wetness will instead *decrease* by 1 point p
 
 When you are both warm and wet, then the water will take 6 points of heat from you each tick. This amount is decreased to just 1 point per tick in humid biomes, which is defined by biomes with the tag `scorchful:humid_biomes`. Humid biomes include Jungles, Swamps, Lush Caves, Oceans, and Rivers. This simulates the effect of high [wet bulb temperatures](https://en.wikipedia.org/wiki/Wet-bulb_temperature). 
 
-# Thirst
+# Sweating
+
+An alternative to swimming, you can also drink water and sweat as a means of getting wet. You can get water from some foods, and also from [Potions](https://minecraft.wiki/w/Potion), [Water Skins](./Water-Skin), and [Cactus Juice](./Bottle-of-Cactus-Juice).
+
+Internally, by water is also sorted on a point system from 0 to 600. However, when sweating, for every point of body water consumed, 2 points are added to wetness. Body water is not consumed unless the player has a temperature greater than 0.
+
+Different foods and drinks provide different amounts of water. Datapacks can configure how much water a food or drink item provides with the item tags `scorchful:is_refreshing`, `scorchful:is_sustaining`, and `scorchful:is_hydrating`. By default these items provide 60, 120, and 300 body water points repectively. 
+
+Here is a list of food and drink items that provide water by default in Scorchful:
+
+| Food or Drink item                     | Water provided   |
+| -------------------------------------- | ---------------- |
+| Water Bottles and Potions              | Hydrating (300)  |
+| Water Skin                             | Hydrating (300)  |
+| Bottle of Cactus Juice                 | Hydrating (300)  |
+| Bucket of Milk                         | Hydrating (300)  |
+| Bottle of Milk (Farmer's Delight)      | Hydrating (300)  |
+| Hot Cocoa (Farmer's Delight)           | Hydrating (300)  |
+| Melon Juice (Farmer's Delight)         | Hydrating (300)  |
+| Apple Cider (Farmer's Delight)         | Hydrating (300)  |
+| Melon Slice                            | Sustaining (120) |
+| Mushroom Stew                          | Sustaining (120) |
+| Rabbit Stew                            | Sustaining (120) |
+| Beetroot Soup                          | Sustaining (120) |
+| Suspicious Stew                        | Sustaining (120) |
+| Beef Stew (Farmer's Delight)           | Sustaining (120) |
+| Chicken Soup (Farmer's Delight)        | Sustaining (120) |
+| Vegetable Soup (Farmer's Delight)      | Sustaining (120) |
+| Fish Stew (Farmer's Delight)           | Sustaining (120) |
+| Pumpkin Soup (Farmer's Delight)        | Sustaining (120) |
+| Baked Cod Stew (Farmer's Delight)      | Sustaining (120) |
+| Noodle Soup (Farmer's Delight)         | Sustaining (120) |
+| Soups and Stews from *most* other mods | Sustaining (120) |
+| Apple                                  | Refreshing (60)  |
+| Golden Apple                           | Refreshing (60)  |
+| Enchanted Golden Apple                 | Refreshing (60)  |
+| Raw Cod                                | Refreshing (60)  |
+| Raw Salmon                             | Refreshing (60)  |
+| Raw Tropical Fish                      | Refreshing (60)  |
+| Pufferfish                             | Refreshing (60)  |
+| Sweet Berries                          | Refreshing (60)  |
+| Glow Berries                           | Refreshing (60)  |
+| Melon Popsicle (Farmer's Delight)      | Refreshing (60)  |
+
 
 # Temperature Effects
+
+As you get hotter, you will face an increasing number of negative effects.
+
+| Temperature Percent | Effect                                                                                 | Entities affected                                 |
+| ------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| 50% and over        | Weakness I                                                                             | Player only                                       |
+| 75% and over        | Mining Fatigue I, Hunger I                                                             | Player Only                                       |
+| 99% and over        | Hunger II, Weakness II                                                                 | Player only                                       |
+| 99% and over        | 1 point overheat damage per second                                                     | All non-immune entities                           |
+| 99% and over        | Nausea                                                                                 | Player only when they do not have Fire Resistance |
+| 50% to 75%          | One heartbeat [sound effect](./Sound-Temperature-Effect) every 66 ticks (~3 seconds)   | Player only                                       |
+| 75% to 90%          | One heartbeat [sound effect](./Sound-Temperature-Effect) every 22 ticks (~1 second)    | Player only                                       |
+| 90.5% to 99%        | One heartbeat [sound effect](./Sound-Temperature-Effect) every 11 ticks (~0.5 seconds) | Player only                                       |
+| 99% and over        | One heartbeat [sound effect](./Sound-Temperature-Effect) every 6 ticks (~0.25 seconds) | Player only                                       |
+
+
+# Armor 
 
 # Other Heat Sources
 
