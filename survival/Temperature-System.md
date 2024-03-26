@@ -86,7 +86,6 @@ Different foods and drinks provide different amounts of water. Datapacks can con
 | Water Bottles and Potions              | Hydrating (300)  |
 | Water Skin                             | Hydrating (300)  |
 | Bottle of Cactus Juice                 | Hydrating (300)  |
-| Bucket of Milk                         | Hydrating (300)  |
 | Bottle of Milk (Farmer's Delight)      | Hydrating (300)  |
 | Hot Cocoa (Farmer's Delight)           | Hydrating (300)  |
 | Melon Juice (Farmer's Delight)         | Hydrating (300)  |
