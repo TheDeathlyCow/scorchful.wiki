@@ -6,7 +6,7 @@ This wiki is still a WIP. For now, please direct any questions to Discord: https
 
 ## 🌡️ Survival
 
-* [Temperature Basics](./Temperature-Basics): ⭐ How Temperature works with Scorchful, and how to not die.
+* [Temperature System](./Temperature-System): ⭐ How Temperature works with Scorchful, and how to not die.
 * [Sandstorms](./Sandstorms)*
 
 ## 🎒 Items
