@@ -74,7 +74,9 @@ Internally, by water is also sorted on a point system from 0 to 600. However, wh
 
 Different foods and drinks provide different amounts of water. Datapacks can configure how much water a food or drink item provides with the item tags `scorchful:is_refreshing`, `scorchful:is_sustaining`, and `scorchful:is_hydrating`. By default these items provide 60, 120, and 300 body water points repectively. 
 
-Here is a list of food and drink items that provide water by default in Scorchful:
+
+<details>
+<summary>List of food and drink items that provide water by default in Scorchful</summary>
 
 | Food or Drink item                     | Water provided   |
 | -------------------------------------- | ---------------- |
@@ -109,6 +111,8 @@ Here is a list of food and drink items that provide water by default in Scorchfu
 | Sweet Berries                          | Refreshing (60)  |
 | Glow Berries                           | Refreshing (60)  |
 | Melon Popsicle (Farmer's Delight)      | Refreshing (60)  |
+
+</details>
 
 
 # Temperature Effects
