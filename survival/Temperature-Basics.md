@@ -76,7 +76,7 @@ Different foods and drinks provide different amounts of water. Datapacks can con
 
 
 <details>
-<summary>List of food and drink items that provide water by default in Scorchful</summary>
+<summary><b>List of food and drink items that provide water by default in Scorchful</b></summary>
 
 | Food or Drink item                     | Water provided   |
 | -------------------------------------- | ---------------- |
@@ -133,6 +133,36 @@ As you get hotter, you will face an increasing number of negative effects.
 
 
 # Armor 
+
+Most armors reduce your ability to stay cool, some improve that ability, and some have no effect. Wearing armor by itself does not make you warmer, but instead increases the amount of heat you receive anytime you do get warmer. By default, ALL armors are assumed to provide a negative heat resistance penality. They must be explicitly added to one of the associated tags in order to change this.
+
+The tags associated with heat resistance are `scorchful:heat_resistance/neutral`, `scorchful:heat_resistance/protective`, `scorchful:heat_resistance/very_protective`, and `scorchful:heat_resistance/very_harmful` (all others are by default harmful - so there is no tag for this level). Untagged items apply -0.5 heat resistance per worn piece. Neutral armors apply no heat resistance modifiers. Very harmful items apply -1 heat resistance per worn piece. Protective items add +0.5 heat resistance per worn piece. Very protective items add +1 heat resistance per worn piece.
+
+For an explanation of how Heat Resistance works internally, see the [Thermoo Wiki](https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Basics-(Datapacks)#resistances). **Note for mod pack makers**: The ID for heat resistance is `thermoo:generic.heat_resistance`. 
+
+<details>
+<summary><b>Default Item Heat Resistance List</b></summary>
+
+| Item/Armor tier                            | Heat resistance modifier       |
+| ------------------------------------------ | ------------------------------ |
+| All Chainmail Armor                        | Neutral (0)                    |
+| All Golden Armor                           | Neutral (0)                    |
+| All Iron Armor                             | Harmful (-0.5 per piece)       |
+| All Leather Armor                          | Harmful (-0.5 per piece)       |
+| All Diamond Armor                          | Harmful (-0.5 per piece)       |
+| All Fur Armor (Frostiful)                  | Very Harmful (-1 per piece)    |
+| All Fur Padded Chainmail Armor (Frostiful) | Very Harmful (-1 per piece)    |
+| Ice Skates (Frostiful)                     | Very Harmful (-1 per piece)    |
+| Armored Ice Skates (Frostiful)             | Very Harmful (-1 per piece)    |
+| Space Suit (Ad Astra)                      | Very Harmful (-1 per piece)    |
+| All Netherite Armor                        | Protective (+0.5 per peice)    |
+| Netherite Space Suit (Ad Astra)            | Protective (+0.5 per piece)    |
+| Turtle Shell                               | Very Protective (+1 per piece) |
+| All other [Turtle Armor](./Turtle-Armor)   | Very Protective (+1 per piece) |
+
+</details>
+
+
 
 # Other Heat Sources
 
