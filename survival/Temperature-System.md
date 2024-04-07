@@ -36,7 +36,7 @@ Your body temperature is displayed as a burning heart overlay on your health bar
 
 # Wetness Display on HUD 
 
-Your wetness is also displayed on the HUD, as a checkerboard behind your hearts. 
+Your wetness is also displayed on the HUD, as a checkerboard behind your hearts. Wetness is also displayed by drips of water falling off the player's body, with more drips meaning the player is wetter.
 
 [[/images/wetness.png]]<br/>
 *A full wetness bar*
