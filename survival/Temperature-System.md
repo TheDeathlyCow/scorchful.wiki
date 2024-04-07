@@ -23,7 +23,7 @@ Another way to get wet is by [Sweating](#sweating). When you drink water, you ga
 
 # Temperature Display on HUD
 
-Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become enguled, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
+Your body temperature is displayed as a burning heart overlay on your health bar. When you reach the maximum body temperature, the hearts become engulfed, similar to frozen hearts (engulfed hearts do not currently work with health bar rework mods like Colourful Hearts).
 
 [[/images/burning_hearts.png]]<br/>
 *The temperature bar just over half of max temperature.*
@@ -32,6 +32,13 @@ Your body temperature is displayed as a burning heart overlay on your health bar
 *A full temperature bar.*
 
 <br/>
+
+# Wetness Display on HUD 
+
+Your wetness is also displayed on the HUD, as a checkerboard behind your hearts. 
+
+[[/images/wetness.png]]<br/>
+*A full wetness bar*
 
 # Passive Heating 
 
