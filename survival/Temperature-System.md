@@ -14,6 +14,7 @@ Another way to get wet is by [Sweating](#sweating). When you drink water, you ga
 | Table of Contents                                                 |
 | ----------------------------------------------------------------- |
 | [Temperature Display](#temperature-display-on-hud)                |
+| [Wetness Display](#wetness-display-on-hud)                        |
 | [Passive Heating / Exposure](#passive-heating)                    |
 | [Cooling](#cooling)                                               |
 | [Thirst and Sweating](#sweating)                                  |
