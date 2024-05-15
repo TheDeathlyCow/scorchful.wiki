@@ -23,3 +23,31 @@ Config options that relate to various client-sided effects. Note that while this
 * Sandstorm particle Z axis velocity `sandStormParticleVelocity`: How fast the sandstorm dust particles move
 * Sandstorm fog start distance `sandStormFogStart`: How far away to start rendering sandstorm fog
 * Sandstorm fog end distance `sandStormFogEnd`: How far away to stop rendering sandstorm fog
+
+# Heating Config
+
+Controls aspects of Scorchful related to temperature.
+
+* :star: Do passive heating `doPassiveHeating`: Enable/disable passive environmental heating
+* :star: Max passive heating percent (0-1) `maxPassiveHeatingScale`: The maximum scale that the environment can heat heat players to. Given as a percentage from 0 to 1 (0 = 0%, 1 = 100%)
+* Enable Turtle Armor status effects `enableTurtleArmorEffects`: Enable/disable water breathing from Turtle Armor
+* Cooling from ice `coolingFromIce`: How much temperature to remove each tick that the player is standing on packed or blue ice
+* Minimum sky light level for heat `minSkyLightLevelForHeat`: The minimum *sky light* level that will start to apply environmental heating
+* Heat from the Sun `heatFromSun`: How much environmental heating to apply from the Sun every tick
+* Scorching biome heat increase `scorchingBiomeHeatIncrease`: How much to increase the environmental heating by when out in the Sun in a Scorching biome (Deserts and Badlands)
+* Sun Hat shade temperature change `sunHatShadeTemperatureChange`: The temperature change to apply to players wearing a Sun Hat in Scorching Biomes each tick
+* On fire warm rate `onFireWarmRate`: How much to increase the temperature of entities on fire each tick
+* On fire warm rate with Fire Resistance `onFireWarmRateWithFireResistance`: How much to increase the temperature of entities on fire each tick, when they have Fire Resistance
+* In lava warm rate `inLavaWarmRate`: The temperature change to apply to entities swimming in Lava each tick
+* Strider out of lava cool rate `striderOutOfLavaCoolRate`: The cooling to apply only to Striders each tick they are not in Lava
+* Powder Snow cool rate when warm `powderSnowCoolRate`: The cooling to apply to entities in Powder Snow each tick (only applies when their temperature is > 0)
+* Fireball strike heat `fireballHeat`: The amount of heat to apply to entities when struck by a fire ball / fire charge
+* Default armor piece heat resistance `defaultArmorHeatResistance`: The default Heat Resistance to apply to all armor pieces that are not explicitly overridden
+* Very warm armor piece heat resistance `veryHarmfulArmorHeatResistance`: The amount of Heat Resistance to apply to very warm armor pieces (such as Fur Armor in Frostiful)
+* Thermally protective armor piece heat resistance `protectiveArmorHeatResistance`: The amount of Heat Resistance to apply to protective armors, such as Netherite
+* Very thermally protective armor piece heat resistance `veryProtectiveArmorHeatResistance`: The amount of Heat Resistance to apply to very protective armors, such as Turtle
+* Water breathing duration per worn piece of Turtle Armor (seconds) `waterBreathingDurationPerTurtleArmorPieceSeconds`: The amount of time to add to the dive water breathing per piece of turtle armor worn, in seconds
+* Light level per heat increase (in The Nether) `lightLevelPerHeatInNether`: How many light levels correspond to a +1 increase in passive temperature, in The Nether
+* Minimum light level for heat (in The Nether) `minLightLevelForHeatInNether`: The minimum light level to begin facing heat, in The Nether
+* Blocks above Lava Ocean per heat increase (in The Nether) `blocksAboveLavaOceanPerHeatInNether`: How many blocks above the lava ocean correspond to a +1 increase in passive temperature, in The Nether
+* Maximum heat from Lava Ocean (in The Nether) `maxHeatFromLavaOceanInNether`: The maximum passive heat that the Lava Ocean can create, in The Nether
