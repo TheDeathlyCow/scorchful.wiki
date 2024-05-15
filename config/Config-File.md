@@ -73,13 +73,13 @@ Server-side options for thirst and wetness.
 
 Server-side options for combat features in Scorchful.
 
-* Fire Charge thrown type `fireBallThrownType`: SMALL, LARGE, or DISABLED. Controls what type of fireball is creating when throwing a fire charge. Small is just like firing from a Dispener and creates a fire on impact. Large is more like a Ghast and creates an explosion, and disabled disables this feature. 
+* :star: Fire Charge thrown type `fireBallThrownType`: SMALL, LARGE, or DISABLED. Controls what type of fireball is creating when throwing a fire charge. Small is just like firing from a Dispener and creates a fire on impact. Large is more like a Ghast and creates an explosion, and disabled disables this feature. 
 
 # Weather Config
 
 Server-side options for weather effects in Scorchful.
 
-* Do Sand Pile accumulation `doSandPileAccumulation`: Enable/disable sand piles accumulating on the ground during sandstorms
+* :star: Do Sand Pile accumulation `doSandPileAccumulation`: Enable/disable sand piles accumulating on the ground during sandstorms
 * Sand Pile accumulation height `sandPileAccumulationHeight`: Sets the maximum height of sand piles that can accumulate during sand storms. Maximum value is 8.
 * Sandstorm Slowness amount (percent from -1 to +1) `sandstormSlownessAmountPercent`: How much to multiply the total speed of entities on the surface by during Sandstorms. Negative values provide slowness, positive values provide speed. 
 
@@ -91,5 +91,5 @@ Options for mod integrations in Scorchful.
 
 Options for integration with [Dehydration](https://modrinth.com/mod/dehydration).
 
-* Minimum water level required for sweating `minWaterLevelForSweat`: The minimum number of water points needed to be able to sweat (similar to how much hunger you need to heal)
+* :star: Minimum water level required for sweating `minWaterLevelForSweat`: The minimum number of water points needed to be able to sweat (similar to how much hunger you need to heal)
 * Maximum water added per level of Rehydration `maxRehydrationWaterAddedPerLevel`: The maximum amount of water points to add when Rehydration pops, per total worn level of the enchantment
