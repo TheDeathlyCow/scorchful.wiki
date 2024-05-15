@@ -6,12 +6,15 @@ Scorchful expands the Turtle armor type in vanilla from just a helmet to a full 
 Turtle Armor is crafted from [Turtle Scutes](https://minecraft.wiki/w/Turtle_Scute), like any other armor.
 
 Turtle Carapace (chestplate):
+
 [[/images/recipes/turtle_chest.png]]
 
 Turtle Knee Pads (leggings):
+
 [[/images/recipes/turtle_legs.png]]
 
 Turtle Flippers (boots):
+
 [[/images/recipes/turtle_boots.png]]
 
 # Usage

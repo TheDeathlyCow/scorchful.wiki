@@ -11,7 +11,7 @@
 
 * [Water Skin](./Water-Skin)
 * [Bottle of Cactus Juice](./Bottle-of-Cactus-Juice)
-* [Turtle-Armor](./Turtle-Armor)
+* [Turtle Armor](./Turtle-Armor)
 * [Sun Hat](./Sun-Hat)
 
 ## 🧊 Blocks
