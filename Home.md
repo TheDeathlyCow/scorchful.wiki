@@ -14,7 +14,7 @@ This wiki is still a WIP. For now, please direct any questions to Discord: https
 * [Water Skin](./Water-Skin)*
 * [Bottle of Cactus Juice](./Bottle-of-Cactus-Juice)*
 * [Turtle-Armor](./Turtle-Armor)*
-* [Sun Hat](./Sun-Hat)*
+* [Sun Hat](./Sun-Hat)
 * [Rehydration Enchantment](./Rehydration)*
 
 ## 🧊 Blocks
