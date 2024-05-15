@@ -26,7 +26,7 @@ Config options that relate to various client-sided effects. Note that while this
 
 # Heating Config
 
-Controls aspects of Scorchful related to temperature.
+Server-side options for temperature and heating.
 
 * :star: Do passive heating `doPassiveHeating`: Enable/disable passive environmental heating
 * :star: Max passive heating percent (0-1) `maxPassiveHeatingScale`: The maximum scale that the environment can heat heat players to. Given as a percentage from 0 to 1 (0 = 0%, 1 = 100%)
@@ -54,7 +54,7 @@ Controls aspects of Scorchful related to temperature.
 
 # Thirst Config
 
-Config options related to thirst and wetness.
+Server-side options for thirst and wetness.
 
 * :star: Temperature from Wetness `temperatureFromWetness`: How much temperature to remove from wet entities, each tick
 * Water from Refreshing food `waterFromRefreshingFood`: The amount of body water provided by consuming Refreshing food and drink
@@ -68,3 +68,28 @@ Config options related to thirst and wetness.
 * On fire dry rate `onFireDryDate`: How many wetness points to remove each tick when on fire
 * :star: Humid biome sweating efficiency `humidBiomeSweatEfficiency`: A multiplier for `temperatureFromWetness` when in a humid biome (Jungles, Rivers, Oceans)
 * Maximum Rehydration Enchantment efficiency `maxRehydrationEfficiency`: Multiplier for `rehydrationDrinkSize` that controls the maximum amount of body water provided by a full suit of Rehydration armor
+
+# Combat Config
+
+Server-side options for combat features in Scorchful.
+
+* Fire Charge thrown type `fireBallThrownType`: SMALL, LARGE, or DISABLED. Controls what type of fireball is creating when throwing a fire charge. Small is just like firing from a Dispener and creates a fire on impact. Large is more like a Ghast and creates an explosion, and disabled disables this feature. 
+
+# Weather Config
+
+Server-side options for weather effects in Scorchful.
+
+* Do Sand Pile accumulation `doSandPileAccumulation`: Enable/disable sand piles accumulating on the ground during sandstorms
+* Sand Pile accumulation height `sandPileAccumulationHeight`: Sets the maximum height of sand piles that can accumulate during sand storms. Maximum value is 8.
+* Sandstorm Slowness amount (percent from -1 to +1) `sandstormSlownessAmountPercent`: How much to multiply the total speed of entities on the surface by during Sandstorms. Negative values provide slowness, positive values provide speed. 
+
+# Mod Integration Config
+
+Options for mod integrations in Scorchful.
+
+## Dehydration Config
+
+Options for integration with [Dehydration](https://modrinth.com/mod/dehydration).
+
+* Minimum water level required for sweating `minWaterLevelForSweat`: The minimum number of water points needed to be able to sweat (similar to how much hunger you need to heal)
+* Maximum water added per level of Rehydration `maxRehydrationWaterAddedPerLevel`: The maximum amount of water points to add when Rehydration pops, per total worn level of the enchantment
