@@ -1,3 +1,4 @@
+
 The Sun Hat is a new wearable hat made from Wheat that reduces the amount of heat from the Sun in Scorching biomes. 
 
 # Obtaining
