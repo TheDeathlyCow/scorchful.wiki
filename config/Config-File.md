@@ -51,3 +51,20 @@ Controls aspects of Scorchful related to temperature.
 * Minimum light level for heat (in The Nether) `minLightLevelForHeatInNether`: The minimum light level to begin facing heat, in The Nether
 * Blocks above Lava Ocean per heat increase (in The Nether) `blocksAboveLavaOceanPerHeatInNether`: How many blocks above the lava ocean correspond to a +1 increase in passive temperature, in The Nether
 * Maximum heat from Lava Ocean (in The Nether) `maxHeatFromLavaOceanInNether`: The maximum passive heat that the Lava Ocean can create, in The Nether
+
+# Thirst Config
+
+Config options related to thirst and wetness.
+
+* :star: Temperature from Wetness `temperatureFromWetness`: How much temperature to remove from wet entities, each tick
+* Water from Refreshing food `waterFromRefreshingFood`: The amount of body water provided by consuming Refreshing food and drink
+* Water from Sustaining food `waterFromSustainingFood`: The amount of body water provided by consuming Sustaining food and drink
+* Water from Hydrating food `waterFromHydratingFood`: The amount of body water provided by consuming Hydrating food and drink 
+* Water from Parching food `waterFromParchingFood`: The amount of body water removed by consuming Parching food and drink 
+* Rehydration drink size `rehydrationDrinkSize`: How much body water needs to be collected before Rehydration will pop
+* Soaking from Splash Potions `soakingFromSplashPotions`: How much soaking is applied when an entity is hit with any Splash Potion
+* Touching water or rain wetness increase per tick `touchingWaterWetnessIncrease`: How much to increase wetness by when touching water or rain each tick. Note that submerging yourself in water will fully soak you, regardless of what this is set to.
+* Dry rate `dryRate`: How many wetness points to remove each tick when not in contact with water
+* On fire dry rate `onFireDryDate`: How many wetness points to remove each tick when on fire
+* :star: Humid biome sweating efficiency `humidBiomeSweatEfficiency`: A multiplier for `temperatureFromWetness` when in a humid biome (Jungles, Rivers, Oceans)
+* Maximum Rehydration Enchantment efficiency `maxRehydrationEfficiency`: Multiplier for `rehydrationDrinkSize` that controls the maximum amount of body water provided by a full suit of Rehydration armor
