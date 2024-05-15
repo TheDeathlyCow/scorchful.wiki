@@ -1,15 +1,15 @@
 The Scorchful Config file is a bit of a beast, but this guide will help walk you through what each of the options do. Items marked with :star: are the "important" options that are fairly straightforward and are the ones you most likely will be wanting to adjust.
 
 
-| Table of Contents                         |
-| ----------------------------------------- |
-| [Update Config](#update-config)           |
-| [Client Config](#client-config)           |
-| [Heating Config](#heating-config)         |
-| [Thirst Config](#thirst-config)           |
-| [Combat Config](#combat-config)           |
-| [Weather Config](#weather-config)         |
-| [Dehydartion Config](#dehydration-config) |
+| Table of Contents                                         |
+| --------------------------------------------------------- |
+| [Update Config](#update-config)                           |
+| [Client Config](#client-config)                           |
+| [Heating Config](#heating-config)                         |
+| [Thirst Config](#thirst-config)                           |
+| [Combat Config](#combat-config)                           |
+| [Weather Config](#weather-config)                         |
+| [Dehydration Mod Integration Config](#dehydration-config) |
 
 # Update Config 
 
