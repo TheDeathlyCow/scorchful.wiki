@@ -127,7 +127,7 @@ Different foods and drinks provide different amounts of water. Datapacks can con
 
 # Temperature Effects
 
-As you get hotter, you will face an increasing number of negative effects.
+As you get hotter, all entities will face an increasing number of negative effects.
 
 | Temperature Percent | Effect                                                                                 | Entities affected                                 |
 | ------------------- | -------------------------------------------------------------------------------------- | ------------------------------------------------- |
@@ -135,12 +135,13 @@ As you get hotter, you will face an increasing number of negative effects.
 | 75% and over        | Mining Fatigue I, Hunger I                                                             | Player Only                                       |
 | 99% and over        | Hunger II, Weakness II                                                                 | Player only                                       |
 | 99% and over        | 1 point overheat damage per second                                                     | All non-immune entities                           |
-| 99% and over        | Nausea                                                                                 | Player only when they do not have Fire Resistance |
+| 99% and over        | [Heat Stroke](./Heat-Stroke)                                                           | Player only when they do not have Fire Resistance |
 | 50% to 75%          | One heartbeat [sound effect](./Sound-Temperature-Effect) every 66 ticks (~3 seconds)   | Player only                                       |
 | 75% to 90%          | One heartbeat [sound effect](./Sound-Temperature-Effect) every 22 ticks (~1 second)    | Player only                                       |
 | 90.5% to 99%        | One heartbeat [sound effect](./Sound-Temperature-Effect) every 11 ticks (~0.5 seconds) | Player only                                       |
 | 99% and over        | One heartbeat [sound effect](./Sound-Temperature-Effect) every 6 ticks (~0.25 seconds) | Player only                                       |
-
+| 0% and over         | Extra speed (scales with temperature)                                                  | Striders only                                     |
+| 99% and over        | Regeneration III                                                                       | Striders only                                     |
 
 # Armor 
 

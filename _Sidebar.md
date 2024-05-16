@@ -6,6 +6,7 @@
 
 * [Temperature System](./Temperature-System) ⭐
 * [Sandstorms](./Sandstorms)
+* [Heat Stroke Status Effect](./Heat-Stroke)
 
 ## 🎒 Items
 

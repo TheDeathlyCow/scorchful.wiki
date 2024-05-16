@@ -7,6 +7,7 @@ This wiki is still a WIP. If you have any questions, feel free to ask on my Disc
 
 * [Temperature System](./Temperature-System): ⭐ How Temperature works with Scorchful, and how to not die.
 * [Sandstorms](./Sandstorms)*
+* [Heat Stroke Status Effect](./Heat-Stroke)
 
 ## 🎒 Items
 
