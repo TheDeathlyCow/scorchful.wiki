@@ -20,6 +20,8 @@ The visual effects can be modified with post processing shaders in a resource pa
 
 The shader definition is `scorchful:shaders/post/heat_stroke`.
 
-The shader uses the custom programs `minecraft:shaders/program/scorchful_periodic_blur` and `minecraft:shaders/program/scorchful_wobble`, and associated fragment shaders.
+The shader uses the custom programs `scorchful:shaders/program/periodic_blur` and `scorchful:shaders/program/wobble`, and associated fragment shaders. In Scorchful 0.7.1 and below these are instead located at `minecraft:shaders/program/scorchful_periodic_blur` and `minecraft:shaders/program/scorchful_wobble`.
 
 Information on shaders can be found here: https://github.com/McTsts/Minecraft-Shaders-Wiki 
+
+Scorchful Shaders also rely on Satin API, which you can find more about here: https://modrinth.com/mod/satin-api/
