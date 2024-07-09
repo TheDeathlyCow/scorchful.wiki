@@ -12,6 +12,8 @@ Heat Stroke applies a visual blur and wobble effect to affected players.
 
 [[/images/heat_stroke.gif]]
 
+If the player is outside during the day in a Desert or Badlands, they will also experience [Heat Visions](./Heat-Visions.md).
+
 # Data values
 
 Heat stroke's ID is `scorchful:heat_stroke`. It can technically have any amplifier, but higher amplifier values do nothing.
