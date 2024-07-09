@@ -12,7 +12,7 @@ Heat Stroke applies a visual blur and wobble effect to affected players.
 
 [[/images/heat_stroke.gif]]
 
-If the player is outside during the day in a Desert or Badlands, they will also experience [Heat Visions](./Heat-Visions.md).
+If the player is outside during the day in a Desert or Badlands, they will also experience [Heat Visions](./Heat-Visions).
 
 # Data values
 

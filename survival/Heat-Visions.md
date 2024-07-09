@@ -1,5 +1,5 @@
 
-When the player is affected by [Heat Stroke](./Heat-Stroke.md) and they are outdoors in a Desert or Badlands, they will experience hallucinations called "Heat Visions". These visions are of various blocks and entities that would be out of place in these biomes, such as Husks during the day, Squids, and Flowers on sand.
+When the player is affected by [Heat Stroke](./Heat-Stroke) and they are outdoors in a Desert or Badlands, they will experience hallucinations called "Heat Visions". These visions are of various blocks and entities that would be out of place in these biomes, such as Husks during the day, Squids, and Flowers on sand.
 
 
 # Spawning
