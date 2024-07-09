@@ -24,6 +24,7 @@ Config options that relate to various client-sided effects. Note that while this
 
 * Do burning heart overlay `doBurningHeartOverlay`: Enable/disable the burning heart overlay temperature indicator
 * Do Sun Hat shading: `doSunHatShading`: Enable/disable the shading effect of wearing a Sun Hat
+* :star: Enable sound temperature effects: Used to enable/disable the heartbeat sound when warm.
 * :star: Enable heat stroke post processing `enableHeatStrokePostProcessing`: Enable/disable the blur and wobble effects of Heat Stroke. May improve performance on low end PCs
 * Sun Hat shade opacity `sunHatShadeOpacity`: Controls how dark the sun hat shading is
 * :star: Enable sandstorm particles `enableSandstormParticles`: Enable/disable dust particles during [Sandstorms](./Sandstorms)
