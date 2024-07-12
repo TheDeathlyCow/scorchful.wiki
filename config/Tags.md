@@ -5,12 +5,12 @@ This page describes the various datapack tags used by Scorchful. It includes bot
 
 Location: `data/(scorchful|thermoo)/tags/armor_material`.
 
-| Tag ID                           | Description                                                         | Default values (summarized)         |
-| -------------------------------- | ------------------------------------------------------------------- | ----------------------------------- |
-| `scorchful:heat_neutral`         | All armor materials that provide no heat resitance buffs or debuffs | Chainmail and gold                  |
-| `thermoo:resistant_to_heat`      | All armor materials that provide heat resistance buffs              | Netherite and Armadillo             |
-| `thermoo:very_resistant_to_heat` | All armor materials that provide *strong* heat resistance buffs     | Vanilla turtle and Scorchful turtle |
-| `thermoo:weak_to_heat`           | All armor materials that provide heat resistance debuffs            | Iron, Diamond, Leather              |
+| Tag ID                           | Description                                                          | Default values (summarized)         |
+| -------------------------------- | -------------------------------------------------------------------- | ----------------------------------- |
+| `scorchful:heat_neutral`         | All armor materials that provide no heat resistance buffs or debuffs | Chainmail and gold                  |
+| `thermoo:resistant_to_heat`      | All armor materials that provide heat resistance buffs               | Netherite and Armadillo             |
+| `thermoo:very_resistant_to_heat` | All armor materials that provide *strong* heat resistance buffs      | Vanilla turtle and Scorchful turtle |
+| `thermoo:weak_to_heat`           | All armor materials that provide heat resistance debuffs             | Iron, Diamond, Leather              |
 
 Note: Changing `thermoo:weak_to_heat` will do nothing, as Scorchful assumes all armor materials are weak to heat unless otherwise tagged for maximum compatibility reasons. This tag is defined in Thermoo, 
 
