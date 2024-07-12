@@ -31,7 +31,7 @@ This wiki is still a WIP. If you have any questions, feel free to ask on my Disc
 # ⚙️ For Mod Pack makers and developers
 
 * [Config file](./Config-File)
-* [Datapack Tags](./Tags)*
+* [Datapack Tags](./Tags)
 * [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Scorchful uses. For the effects that are actually in Scorchful see [Temperature System](./Temperature-System#temperature-effects).
 * [Sound Temperature Effect](./Sound-Temperature-Effect)*
 * [Mod Integrations](./Mod-Integrations.md)*: A summary of the integrations provided by Scorchful
