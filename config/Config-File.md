@@ -54,10 +54,6 @@ Server-side options for temperature and heating.
 * Strider out of lava cool rate `striderOutOfLavaCoolRate`: The cooling to apply only to Striders each tick they are not in Lava
 * Powder Snow cool rate when warm `powderSnowCoolRate`: The cooling to apply to entities in Powder Snow each tick (only applies when their temperature is > 0)
 * Fireball strike heat `fireballHeat`: The amount of heat to apply to entities when struck by a fire ball / fire charge
-* Default armor piece heat resistance `defaultArmorHeatResistance`: The default Heat Resistance to apply to all armor pieces that are not explicitly overridden
-* Very warm armor piece heat resistance `veryHarmfulArmorHeatResistance`: The amount of Heat Resistance to apply to very warm armor pieces (such as Fur Armor in Frostiful)
-* Thermally protective armor piece heat resistance `protectiveArmorHeatResistance`: The amount of Heat Resistance to apply to protective armors, such as Netherite
-* Very thermally protective armor piece heat resistance `veryProtectiveArmorHeatResistance`: The amount of Heat Resistance to apply to very protective armors, such as Turtle
 * Water breathing duration per worn piece of Turtle Armor (seconds) `waterBreathingDurationPerTurtleArmorPieceSeconds`: The amount of time to add to the dive water breathing per piece of turtle armor worn, in seconds
 * Light level per heat increase (in The Nether) `lightLevelPerHeatInNether`: How many light levels correspond to a +1 increase in passive temperature, in The Nether
 * Minimum light level for heat (in The Nether) `minLightLevelForHeatInNether`: The minimum light level to begin facing heat, in The Nether
@@ -86,6 +82,11 @@ Server-side options for thirst and wetness.
 Server-side options for combat features in Scorchful.
 
 * :star: Fire Charge thrown type `fireBallThrownType`: SMALL, LARGE, or DISABLED. Controls what type of fireball is creating when throwing a fire charge. Small is just like firing from a Dispener and creates a fire on impact. Large is more like a Ghast and creates an explosion, and disabled disables this feature. 
+* :star: Enable Desert Visions `enableDesertVisions`: Enable/disable [Heat Visions](./Heat-Visions)
+* Default armor piece heat resistance `defaultArmorHeatResistance`: The default Heat Resistance to apply to all armor pieces that are not explicitly overridden
+* Very warm armor piece heat resistance `veryHarmfulArmorHeatResistance`: The amount of Heat Resistance to apply to very warm armor pieces (such as Fur Armor in Frostiful)
+* Thermally protective armor piece heat resistance `protectiveArmorHeatResistance`: The amount of Heat Resistance to apply to protective armors, such as Netherite
+* Very thermally protective armor piece heat resistance `veryProtectiveArmorHeatResistance`: The amount of Heat Resistance to apply to very protective armors, such as Turtle
 
 # Weather Config
 
