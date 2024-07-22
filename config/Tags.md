@@ -14,6 +14,8 @@ Location: `data/(scorchful|thermoo)/tags/armor_material`.
 
 Note: Changing `thermoo:weak_to_heat` will do nothing, as Scorchful assumes all armor materials are weak to heat unless otherwise tagged for maximum compatibility reasons. This tag is defined in Thermoo, which you may want to read more about [here](https://github.com/TheDeathlyCow/thermoo/wiki/Armor-Materials-API).
 
+See [the Config file page](./Config-File#combat-config) for how to customize the heat resistance values.
+
 # Block Tags
 
 Location: `data/scorchful/tags/block`.
