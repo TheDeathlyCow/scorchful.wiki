@@ -94,6 +94,8 @@ Different foods and drinks provide different amounts of water. Datapacks can con
 | Water Bottles and Potions              | Hydrating (300)  |
 | Water Skin                             | Hydrating (300)  |
 | Bottle of Cactus Juice                 | Hydrating (300)  |
+| Ominous Bottle                         | Hydrating (300)  |
+| Bucket of Milk                         | Hydrating (300)  |
 | Bottle of Milk (Farmer's Delight)      | Hydrating (300)  |
 | Hot Cocoa (Farmer's Delight)           | Hydrating (300)  |
 | Melon Juice (Farmer's Delight)         | Hydrating (300)  |
@@ -120,7 +122,15 @@ Different foods and drinks provide different amounts of water. Datapacks can con
 | Pufferfish                             | Refreshing (60)  |
 | Sweet Berries                          | Refreshing (60)  |
 | Glow Berries                           | Refreshing (60)  |
+| Carrot                                 | Refreshing (60)  |
+| Golden Carrot                          | Refreshing (60)  |
+| Potato (raw)                           | Refreshing (60)  |
+| Beetroot                               | Refreshing (60)  |
 | Melon Popsicle (Farmer's Delight)      | Refreshing (60)  |
+| Vegetables from *most* other mods      | Refreshing (60)  |
+| Fruits from *most* other mods          | Refreshing (60)  |
+| Raw Fish from *most* other mods        | Refreshing (60)  |
+| Berries from *most* other mods         | Refreshing (60)  |
 
 </details>
 
