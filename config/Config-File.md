@@ -41,6 +41,7 @@ Config options that relate to various client-sided effects. Note that while this
 Server-side options for temperature and heating.
 
 * :star: Do passive heating `doPassiveHeating`: Enable/disable passive environmental heating
+* :star: Passive heating tick interval `passiveHeatingTickInterval`: How many ticks should occur between applying heat to a player from the environment. Setting this to large values can be used to slow heat down.
 * :star: Max passive heating percent (0-1) `maxPassiveHeatingScale`: The maximum scale that the environment can heat heat players to. Given as a percentage from 0 to 1 (0 = 0%, 1 = 100%)
 * Enable Turtle Armor status effects `enableTurtleArmorEffects`: Enable/disable water breathing from Turtle Armor
 * Cooling from ice `coolingFromIce`: How much temperature to remove each tick that the player is standing on packed or blue ice
