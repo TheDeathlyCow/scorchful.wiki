@@ -58,14 +58,16 @@ Location: `data/scorchful/tags/item`.
 
 Location: `data/scorchful/tags/worldgen/biome`.
 
-| Tag ID                                            | Description                                                       | Default values (summarized)                                             |
-| ------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| `scorchful:has_feature/crimson_lily_patch`        | Which biomes Crimson Lily patches generate in                     | Crimson Forest                                                          |
-| `scorchful:has_feature/sparse_crimson_lily_patch` | Which biomes Sparse Crimson Lily patches generate in              | Nether Wastes                                                           |
-| `scorchful:has_structure/warped_lily_farm`        | Which biomes Warped Lily Farms generate in                        | Warped Forest                                                           |
-| 'Heat vision' tags                                | Controls the biomes of the various [Heat Visions](./Heat-Visions) | See [Heat Visions](./Heat-Visions) for a more detailed breakdown        |
-| `scorchful:has_red_sand_storms`                   | Which biomes should have Red Sandstorms                           | All badlands-like biomes                                                |
-| `scorchful:has_regular_sand_storms`               | Which biomes should have regular Sandstorms                       | All Desert-like biomes                                                  |
-| `scorchful:has_regular_sand_storms`               | Which biomes should have regular Sandstorms                       | All Desert-like biomes                                                  |
-| Humid, Scorching, Warm Biomes                     | Affects how temperature works in various biomes                   | See [the Overworld section](./Temperature-System#Overworld) for details |
+| Tag ID                                            | Description                                                                              | Default values (summarized)                                                         |
+| ------------------------------------------------- | ---------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `scorchful:has_feature/crimson_lily_patch`        | Which biomes Crimson Lily patches generate in                                            | Crimson Forest                                                                      |
+| `scorchful:has_feature/sparse_crimson_lily_patch` | Which biomes Sparse Crimson Lily patches generate in                                     | Nether Wastes                                                                       |
+| `scorchful:has_structure/warped_lily_farm`        | Which biomes Warped Lily Farms generate in                                               | Warped Forest                                                                       |
+| 'Heat vision' tags                                | Controls the biomes of the various [Heat Visions](./Heat-Visions)                        | See [Heat Visions](./Heat-Visions) for a more detailed breakdown                    |
+| `scorchful:has_red_sand_storms`                   | Which biomes should have Red Sandstorms                                                  | All badlands-like biomes                                                            |
+| `scorchful:has_regular_sand_storms`               | Which biomes should have regular Sandstorms                                              | All Desert-like biomes                                                              |
+| `scorchful:has_regular_sand_storms`               | Which biomes should have regular Sandstorms                                              | All Desert-like biomes                                                              |
+| `scorchful:humid_biomes`                          | Which biomes are 'humid' in the temperature system                                       | See [the Temperature System page](./Temperature-System#Cooling) for details         |
+| Seasonal Temperature tags                         | Which tags are used to define warm and scorching biomes, depending on the current season | See [Overworld Temperature System page](./Temperature-System#Overworld) for details |
+
 

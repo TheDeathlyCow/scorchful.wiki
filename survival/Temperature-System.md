@@ -47,11 +47,34 @@ Your wetness is also displayed on the HUD, as a checkerboard behind your hearts.
 
 In the Overworld, passive heating primarily comes from the Sun. During the day, when the player is exposed to the Sun in a warm biome, they will slowly gain heat over time. This heat is increased in Scorching biomes. 
 
-Biomes with a temperature over `0.95`, or that belong to the tag `scorchful:warm_biomes`, are considered to be warm and are given a base temperature increase of 1 point per tick (equivalent to being ~30°C). This includes Jungles, Savannas, Deserts, Badlands, Stony Peaks, Mushroom biomes, Mangrove Swamps, Beaches, Warm Oceans. 
+Biomes with a temperature over `0.95`, or that belong to the warm biome [tag](./Tags#Seasonal-Temperature-Biome-Tags), are considered to be warm and are given a base temperature increase of 1 point per tick (equivalent to being ~30°C). This includes Jungles, Savannas, Deserts, Badlands, Stony Peaks, Mushroom biomes, Mangrove Swamps, Beaches, Warm Oceans. 
 
-Temperature is based on the `temperature` field of a [custom biome](https://minecraft.wiki/w/Custom_biome). This is the temperature used for snow and grass colour, not the temperature used for noise generation.
+Temperature is based on the `temperature` field of a [custom biome](https://minecraft.wiki/w/Biome_definition). This is the temperature used for snow and grass colour, not the temperature used for noise generation.
 
-Biomes that belong to the tag `scorchful:scorching_biomes` are considered to be Scorching biomes and provide an additional +1 temperature point per tick during the day (for a total of +2 temperature per tick, equivalent to being ~40°C). This includes only Desert and Badlands. This effect is cancelled if the player is wearing a [Sun Hat](./Sun-Hat).
+Biomes that belong to the scorching biome [tag](./Tags#Seasonal-Temperature-Biome-Tags) are considered to be Scorching biomes and provide an additional +1 temperature point per tick during the day (for a total of +2 temperature per tick, equivalent to being ~40°C). This includes only Desert and Badlands. This effect is cancelled if the player is wearing a [Sun Hat](./Sun-Hat).
+
+The exact tags used here changes depending on the season, if a seasons mod is installed. For example, if the current season is Spring, then the spring tags will be used to define the warm and scorching biomes.
+
+<details>
+<summary>Temperature Tags Default Definitions</summary>
+
+| Tag ID                                   | Default Values (summarized)                                            |
+| ---------------------------------------- | ---------------------------------------------------------------------- |
+| `scorchful:temperature/spring/warm`      | Swamps, Jungles, Deserts, Badlands, Savannas, Stony Peaks, Warm Oceans |
+| `scorchful:temperature/spring/scorching` | Deserts, Badlands                                                      |
+| `scorchful:temperature/summer/warm`      | Temperate biomes like Plains, Forests, etc                             |
+| `scorchful:temperature/summer/scorching` | All Warm *and* Scorching biomes from Spring                            |
+| `scorchful:temperature/autumn/warm`      | All Warm biomes from Spring                                            |
+| `scorchful:temperature/autumn/scorching` | All Scorching biomes from Spring                                       |
+| `scorchful:temperature/winter/warm`      | All Scorching biomes from Spring                                       |
+| `scorchful:temperature/winter/scorching` | Empty                                                                  |
+
+</details>
+
+<br/>
+
+> [!IMPORTANT]
+> Scorchful does not add seasons by itself. You must install a Seasons mod like [Fabric Seasons](https://modrinth.com/mod/fabric-seasons) or [Serene Seasons](https://modrinth.com/mod/serene-seasons) **AND** [Thermoo Patches](https://modrinth.com/mod/thermoo-patches) to make Scorchful aware of the seasons. If these mods are not installed, then Scorchful will use the **Spring** tags by default.
 
 
 ## The Nether
