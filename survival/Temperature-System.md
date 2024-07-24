@@ -53,7 +53,7 @@ Temperature is based on the `temperature` field of a [custom biome](https://mine
 
 Biomes that belong to the scorching biome [tag](./Tags#Seasonal-Temperature-Biome-Tags) are considered to be Scorching biomes and provide an additional +1 temperature point per tick during the day (for a total of +2 temperature per tick, equivalent to being ~40°C). This includes only Desert and Badlands. This effect is cancelled if the player is wearing a [Sun Hat](./Sun-Hat).
 
-The exact tags used here changes depending on the season, if a seasons mod is installed. For example, if the current season is Spring, then the spring tags will be used to define the warm and scorching biomes.
+The exact tags used here changes depending on the season, if a seasons mod is installed. For example, if the current season is Spring, then the spring tags will be used to define the warm and scorching biomes. If a seasons mod is not installed, then Scorchful will use the **Spring** tags by default.
 
 <details>
 <summary>Temperature Tags Default Definitions</summary>
