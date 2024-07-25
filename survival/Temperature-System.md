@@ -1,4 +1,5 @@
-
+> [!TIP]
+> **TL;DR**: You get hot from being outside during the day in the Overworld and from being close to the Lava Ocean in The Nether. Swimming in water and drinking water to sweat is how you cool down.
 
 Scorchful expands on the freezing temperature system in [Frostiful](https://github.com/TheDeathlyCow/frostiful) with warm temperatures and overheating. Frostiful is itself an expansion of Powder Snow freezing; so internally temperature in Scorchful is very similar to Powder Snow. It uses an integer point system where 0 is the minimum temperature and 6,300 is the maximum. 6,300 was chosen as it is a suitably high multiple of 140 - the vanilla maximum freezing ticks value for Powder Snow.
 
