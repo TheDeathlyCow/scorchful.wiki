@@ -107,3 +107,9 @@ Options for integration with [Dehydration](https://modrinth.com/mod/dehydration)
 
 * :star: Minimum water level required for sweating `minWaterLevelForSweat`: The minimum number of water points needed to be able to sweat (similar to how much hunger you need to heal)
 * Maximum water added per level of Rehydration `maxRehydrationWaterAddedPerLevel`: The maximum amount of water points to add when Rehydration pops, per total worn level of the enchantment
+
+## Seasons Config
+
+Options for integration with Seasons mods like [Fabric Seasons](https://modrinth.com/mod/fabric-seasons) and [Serene Seasons](https://modrinth.com/mod/serene-seasons). Note that [Thermoo Patches](https://modrinth.com/mod/thermoo-patches) is required for Scorchful to be aware of seasons.
+
+* :star: Enable seasons integration `enableSeasonsIntegration`: Toggles seasons integration. If set to false, Scorchful will treat all biomes as if it were Spring. 
