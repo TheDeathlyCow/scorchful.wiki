@@ -48,7 +48,7 @@ Your wetness is also displayed on the HUD, as a checkerboard behind your hearts.
 
 In the Overworld, passive heating primarily comes from the Sun. During the day, when the player is exposed to the Sun in a warm biome, they will slowly gain heat over time. This heat is increased in Scorching biomes. 
 
-Biomes with a temperature over `0.95`, or that belong to the warm biome [tag](./Tags#Seasonal-Temperature-Biome-Tags), are considered to be warm and are given a base temperature increase of 1 point per tick (equivalent to being ~30°C). This includes Jungles, Savannas, Deserts, Badlands, Stony Peaks, Mushroom biomes, Mangrove Swamps, Beaches, Warm Oceans. 
+Biomes that belong to the warm biome [tag](./Tags#Seasonal-Temperature-Biome-Tags), are considered to be warm and are given a base temperature increase of 1 point per tick (equivalent to being ~30°C). This includes Jungles, Savannas, Deserts, Badlands, Stony Peaks, Mushroom biomes, Mangrove Swamps, Beaches, Warm Oceans. 
 
 Temperature is based on the `temperature` field of a [custom biome](https://minecraft.wiki/w/Biome_definition). This is the temperature used for snow and grass colour, not the temperature used for noise generation.
 
