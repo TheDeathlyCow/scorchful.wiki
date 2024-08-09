@@ -8,7 +8,7 @@ Heat Stroke is not obtainable in potion form, it can only be obtained from havin
 
 # Visual Effects
 
-Heat Stroke applies a visual blur and wobble effect to affected players. 
+Heat Stroke applies a visual blur and wobble effect to the screens of affected players. 
 
 [[/images/heat_stroke.gif]]
 
