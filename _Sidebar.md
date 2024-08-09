@@ -6,7 +6,6 @@
 
 * [Temperature System](./Temperature-System) ⭐
 * [Sandstorms](./Sandstorms)
-* [Heat Stroke Status Effect](./Heat-Stroke)
 * [Heat Visions](./Heat-Visions)
 
 ## 🎒 Items
@@ -25,6 +24,12 @@
 ## 🏰 Structures
 
 * [Warped Lily Farm](./Warped-Lily-Farm)
+
+## 🪄 Enchantments and Status Effects
+
+* [Rehydration Enchantment](./Rehydration)*
+* [Heat Stroke Status Effect](./Heat-Stroke)
+* [Fear Status Effect](./Fear)
 
 ## ⚙️ Config
 

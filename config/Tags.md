@@ -40,7 +40,8 @@ Location: `data/(scorchful|thermoo)/tags/entity_type`.
 | `scorchful:does_not_slow_in_sandstorm` | Entities that are not slowed by the wind of a [Sandstorm](./Sandstorms) | Camels and Bosses                                                                        |
 | `thermoo:benefits_from_heat`           | Entities that benefit from being warm                                   | Striders, Blazes, Magma Cubes, as well as enties extra suseptible to cold                |
 | `thermoo:heat_immune`                  | Entities that are fully immune to heat                                  | Husks, Camels, Wither Skeletons, Ghasts, and Bosses                                      |
-
+| `scorchful:unbendable_mind`            | A base tag for entities that cannot be affected by illusion magic       | Ender Dragons, Withers, Wardens, Elder Guardians, Phantoms                               |
+| `scorchful:immune_to_fear`             | Entities that are immune to [Fear](./Fear)                              | `#scorchful:unbendable_mind`                                                             |
 
 # Item Tags
 

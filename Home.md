@@ -7,7 +7,6 @@ This wiki is still a WIP. If you have any questions, feel free to ask on my Disc
 
 * [Temperature System](./Temperature-System): ⭐ How Temperature works with Scorchful, and how to not die.
 * [Sandstorms](./Sandstorms)*
-* [Heat Stroke Status Effect](./Heat-Stroke)
 * [Heat Visions](./Heat-Visions)
 
 ## 🎒 Items
@@ -16,7 +15,6 @@ This wiki is still a WIP. If you have any questions, feel free to ask on my Disc
 * [Bottle of Cactus Juice](./Bottle-of-Cactus-Juice)*
 * [Turtle Armor](./Turtle-Armor)
 * [Sun Hat](./Sun-Hat)
-* [Rehydration Enchantment](./Rehydration)*
 
 ## 🧊 Blocks
 
@@ -27,6 +25,12 @@ This wiki is still a WIP. If you have any questions, feel free to ask on my Disc
 ## 🏰 Structures
 
 * [Warped Lily Farm](./Warped-Lily-Farm)*
+
+## 🪄 Enchantments and Status Effects
+
+* [Rehydration Enchantment](./Rehydration)*
+* [Heat Stroke Status Effect](./Heat-Stroke)
+* [Fear Status Effect](./Fear)
 
 # ⚙️ For Mod Pack makers and developers
 
