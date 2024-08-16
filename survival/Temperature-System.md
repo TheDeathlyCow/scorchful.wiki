@@ -96,7 +96,9 @@ Swimming in water and standing in rain both increase wetness by 1 point per tick
 
 When wetness is not increased, then wetness will instead *decrease* by 1 point per tick. The amount it decreases by is increased by standing near light sources or being on fire.
 
-When you are both warm and wet, then the water will take 6 points of heat from you each tick. This amount is decreased to just 1 point per tick in humid biomes, which is defined by biomes with the tag `scorchful:humid_biomes`. Humid biomes include Jungles, Swamps, Lush Caves, Oceans, and Rivers. This simulates the effect of high [wet bulb temperatures](https://en.wikipedia.org/wiki/Wet-bulb_temperature). 
+When you are both warm and wet, then the water will take 6 points of heat from you each tick. This amount is decreased to just 2 points per tick in humid biomes, which is defined by biomes with the tag `scorchful:humid_biomes`. Humid biomes include Jungles, Swamps, Lush Caves, Oceans, and Rivers. This simulates the effect of high [wet bulb temperatures](https://en.wikipedia.org/wiki/Wet-bulb_temperature). 
+
+If you have Serene Seasons and Thermoo Patches installed, humidity will become more dynamic seasons. Specifically, the cooling will reduce to 1 point per tick during the Mid Wet Season, and increase to 3 points per tick during the Mid Dry Season. This will only occur in surface biomes that are considered to be both humid and tropical, so Lush Caves and Dripstone Caves are not affected. 
 
 If the player is wearing armor enchanted with [Rehydration](./Rehydration), then some of the water lost to cooling in this way will be recycled as thirst.
 

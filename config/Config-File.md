@@ -10,6 +10,7 @@ The Scorchful Config file is a bit of a beast, but this guide will help walk you
 | [Combat Config](#combat-config)                           |
 | [Weather Config](#weather-config)                         |
 | [Dehydration Mod Integration Config](#dehydration-config) |
+| [Seasons Mod Integration Config](#seasons-config)         |
 
 # Update Config 
 
@@ -113,3 +114,5 @@ Options for integration with [Dehydration](https://modrinth.com/mod/dehydration)
 Options for integration with Seasons mods like [Fabric Seasons](https://modrinth.com/mod/fabric-seasons) and [Serene Seasons](https://modrinth.com/mod/serene-seasons). Note that [Thermoo Patches](https://modrinth.com/mod/thermoo-patches) is required for Scorchful to be aware of seasons.
 
 * :star: Enable seasons integration `enableSeasonsIntegration`: Toggles seasons integration. If set to false, Scorchful will treat all biomes as if it were Spring. 
+* Wet Season humid biome sweat efficiency `wetSeasonHumidBiomeSweatEfficiency`: How efficient [sweating](./Temperature-System#Sweating) is during the Wet Season in humid tropical biomes. This feature is exclusive to Serene Seasons. 
+* Dry Season humid biome sweat efficiency `drySeasonHumidBiomeSweatEfficiency`: How efficient [sweating](./Temperature-System#Sweating) is during the Dry Season in humid tropical biomes. This feature is exclusive to Serene Seasons. 

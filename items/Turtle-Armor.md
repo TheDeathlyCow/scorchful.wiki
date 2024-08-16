@@ -3,7 +3,12 @@ Scorchful expands the Turtle armor type in vanilla from just a helmet to a full 
 
 # Obtaining
 
-Turtle Armor is crafted from [Turtle Scutes](https://minecraft.wiki/w/Turtle_Scute), like any other armor.
+Turtle Armor is crafted from [Turtle Scutes](https://minecraft.wiki/w/Turtle_Scute), like any other armor. However, Turtle Scutes are now also obtainable from Ship Wrecks and Buried Treasure chests with the following rates:
+
+- Buried Treasure Chests now contain 2-8 Turtle Scutes 
+- Shipwreck 'supply' chests now have a 25% chance of containing 1 Turtle Scute
+- Shipwreck 'treasure' chests now contain 1-4 Turtle Scutes
+
 
 Turtle Carapace (chestplate):
 
