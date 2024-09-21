@@ -61,6 +61,7 @@ Server-side options for temperature and heating.
 * Minimum light level for heat (in The Nether) `minLightLevelForHeatInNether`: The minimum light level to begin facing heat, in The Nether
 * Blocks above Lava Ocean per heat increase (in The Nether) `blocksAboveLavaOceanPerHeatInNether`: How many blocks above the lava ocean correspond to a +1 increase in passive temperature, in The Nether
 * Maximum heat from Lava Ocean (in The Nether) `maxHeatFromLavaOceanInNether`: The maximum passive heat that the Lava Ocean can create, in The Nether
+* Temperature from cooling food `temperatureFromCoolingFood`: Temperature change to apply to players after eating items with the tag `scorchful:is_cooling_food`
 
 # Thirst Config
 

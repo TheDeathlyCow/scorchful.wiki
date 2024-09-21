@@ -53,7 +53,7 @@ Location: `data/scorchful/tags/item`.
 | `scorchful:is_sun_protecting_hat` | Items that, when worn in the Head slot, provide a shade effect similar to the [Sun Hat](./Sun-Hat) | Sun Hat                                                                                                |
 | `scorchful:sand_piles`            | The sand pile items                                                                                | Sand Pile, Red Sand Pile                                                                               |
 | `scorchful:turtle_armor`          | The turtle armor set                                                                               | All Turtle Armour items, including the vanilla Turtle Helmet                                           |
-
+| `scorchful:is_cooling_food`       | Directly applies cooling to players when consumed                                                  | Ice creams from Let's Do Beachparty, and Icicles from Immersive Weathering                             |
 
 # Biome Tags
 
