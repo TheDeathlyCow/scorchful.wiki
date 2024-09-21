@@ -1,6 +1,9 @@
 
 This wiki is still a WIP. If you have any questions, feel free to ask on my Discord: https://discord.gg/aqASuWebRU. Questions on Discord may end up as a FAQ here in the future. 
 
+> [!NOTE]
+> This wiki reflects the content of Scorchful as of the latest 1.21.1 release. Some content shown here may not appear in game if you are on an older version (such as 1.20.1). There are NO PLANS to backport any features to 1.20.1. 
+
 # For Players
 
 ## 🌡️ Survival

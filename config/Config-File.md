@@ -47,8 +47,8 @@ Server-side options for temperature and heating.
 * Enable Turtle Armor status effects `enableTurtleArmorEffects`: Enable/disable water breathing from Turtle Armor
 * Cooling from ice `coolingFromIce`: How much temperature to remove each tick that the player is standing on packed or blue ice
 * Minimum sky light level for heat `minSkyLightLevelForHeat`: The minimum *sky light* level that will start to apply environmental heating
-* Heat from the Sun `heatFromSun`: How much environmental heating to apply from the Sun every tick
-* Scorching biome heat increase `scorchingBiomeHeatIncrease`: How much to increase the environmental heating by when out in the Sun in a Scorching biome (Deserts and Badlands)
+* :star: Heat from the Sun `heatFromSun`: How much environmental heating to apply from the Sun every tick
+* :star: Scorching biome heat increase `scorchingBiomeHeatIncrease`: How much to increase the environmental heating by when out in the Sun in a Scorching biome (Deserts and Badlands)
 * Sun Hat shade temperature change `sunHatShadeTemperatureChange`: The temperature change to apply to players wearing a Sun Hat in Scorching Biomes each tick
 * On fire warm rate `onFireWarmRate`: How much to increase the temperature of entities on fire each tick
 * On fire warm rate with Fire Resistance `onFireWarmRateWithFireResistance`: How much to increase the temperature of entities on fire each tick, when they have Fire Resistance
