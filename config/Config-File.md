@@ -24,9 +24,12 @@ The update config is used to enable or disable automatic config updates when sig
 Config options that relate to various client-sided effects. Note that while this section appears on dedicated servers, changing it there has no effect on players.
 
 * Do burning heart overlay `doBurningHeartOverlay`: Enable/disable the burning heart overlay temperature indicator
+* Do soaking overlay `doSoakingOverlay`: Enable/disable the soaking overlay on the health bar
 * Do Sun Hat shading: `doSunHatShading`: Enable/disable the shading effect of wearing a Sun Hat
-* :star: Enable sound temperature effects: Used to enable/disable the heartbeat sound when warm.
+* :star: Enable sound temperature effects `enableSoundTemperatureEffects`: Used to enable/disable the heartbeat sound when warm.
+* Enable drip particles when wet `enableWetDripParticles`: Enable/disable the drip particles when wet
 * :star: Enable heat stroke post processing `enableHeatStrokePostProcessing`: Enable/disable the blur and wobble effects of Heat Stroke. May improve performance on low end PCs
+* :star: Enable fear post processing `enableFearPostProcessing`: Enable/disable the desaturation effects of the Fear status effect
 * Sun Hat shade opacity `sunHatShadeOpacity`: Controls how dark the sun hat shading is
 * :star: Enable sandstorm particles `enableSandstormParticles`: Enable/disable dust particles during [Sandstorms](./Sandstorms)
 * :star: Enable sandstorm fog `enableSandstormFog`: Enable/disable the dense fog effect during Sandstorms
@@ -72,7 +75,7 @@ Server-side options for thirst and wetness.
 * Water from Sustaining food `waterFromSustainingFood`: The amount of body water provided by consuming Sustaining food and drink
 * Water from Hydrating food `waterFromHydratingFood`: The amount of body water provided by consuming Hydrating food and drink 
 * Water from Parching food `waterFromParchingFood`: The amount of body water removed by consuming Parching food and drink 
-* Rehydration drink size `rehydrationDrinkSize`: How much body water needs to be collected before Rehydration will pop
+* Rehydration drink size `rehydrationDrinkSize`: The threshold for how much body water needs to be collected before Rehydration will automatically rehydrate the player
 * Soaking from Splash Potions `soakingFromSplashPotions`: How much soaking is applied when an entity is hit with any Splash Potion
 * Touching water or rain wetness increase per tick `touchingWaterWetnessIncrease`: How much to increase wetness by when touching water or rain each tick. Note that submerging yourself in water will fully soak you, regardless of what this is set to.
 * Dry rate `dryRate`: How many wetness points to remove each tick when not in contact with water
@@ -84,12 +87,14 @@ Server-side options for thirst and wetness.
 
 Server-side options for combat features in Scorchful.
 
-* :star: Fire Charge thrown type `fireBallThrownType`: SMALL, LARGE, or DISABLED. Controls what type of fireball is creating when throwing a fire charge. Small is just like firing from a Dispener and creates a fire on impact. Large is more like a Ghast and creates an explosion, and disabled disables this feature. 
+* :star: Fire Charge thrown type `fireBallThrownType`: One of SMALL, LARGE, or DISABLED. Controls what type of fireball is creating when throwing a fire charge. Small is just like firing from a Dispener and creates a fire on impact. Large is more like a Ghast and creates an explosion, and disabled disables this feature. 
 * :star: Enable Desert Visions `enableDesertVisions`: Enable/disable [Heat Visions](./Heat-Visions)
 * Default armor piece heat resistance `defaultArmorHeatResistance`: The default Heat Resistance to apply to all armor pieces that are not explicitly overridden
 * Very warm armor piece heat resistance `veryHarmfulArmorHeatResistance`: The amount of Heat Resistance to apply to very warm armor pieces (such as Fur Armor in Frostiful)
 * Thermally protective armor piece heat resistance `protectiveArmorHeatResistance`: The amount of Heat Resistance to apply to protective armors, such as Netherite
 * Very thermally protective armor piece heat resistance `veryProtectiveArmorHeatResistance`: The amount of Heat Resistance to apply to very protective armors, such as Turtle
+* Fear detection range multiplier `veryProtectiveArmorHeatResistance`: How much to multiply an entity's (including players) hostile mob detection range by.
+* Impaling damage per level `impalingDamagePerLevel`: How much damage the Impaling enchantment should do to wet entities, per level of Impaling
 
 # Weather Config
 
@@ -98,6 +103,7 @@ Server-side options for weather effects in Scorchful.
 * :star: Do Sand Pile accumulation `doSandPileAccumulation`: Enable/disable sand piles accumulating on the ground during sandstorms
 * Sand Pile accumulation height `sandPileAccumulationHeight`: Sets the maximum height of sand piles that can accumulate during sand storms. Maximum value is 8.
 * Sandstorm Slowness amount (percent from -1 to +1) `sandstormSlownessAmountPercent`: How much to multiply the total speed of entities on the surface by during Sandstorms. Negative values provide slowness, positive values provide speed. 
+* Sandstorm Follow Range reduction amount (percent from -1 to +1) `sandstormFollowRangeReductionPercent`: How much to multiply the total follow range of entities on the surface by during Sandstorms. Negative values decrease follow range, positive values increase it.
 
 # Mod Integration Config
 
@@ -108,7 +114,6 @@ Options for mod integrations in Scorchful.
 Options for integration with [Dehydration](https://modrinth.com/mod/dehydration).
 
 * :star: Minimum water level required for sweating `minWaterLevelForSweat`: The minimum number of water points needed to be able to sweat (similar to how much hunger you need to heal)
-* Maximum water added per level of Rehydration `maxRehydrationWaterAddedPerLevel`: The maximum amount of water points to add when Rehydration pops, per total worn level of the enchantment
 
 ## Seasons Config
 
