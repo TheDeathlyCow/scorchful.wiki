@@ -3,7 +3,7 @@
 
 Scorchful expands on the freezing temperature system in [Frostiful](https://github.com/TheDeathlyCow/frostiful) with warm temperatures and overheating. Frostiful is itself an expansion of Powder Snow freezing; so internally temperature in Scorchful is very similar to Powder Snow. It uses an integer point system where 0 is the minimum temperature and 6,300 is the maximum. 6,300 was chosen as it is a suitably high multiple of 140 - the vanilla maximum freezing ticks value for Powder Snow.
 
-There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, and [active heating](#other-heat-sources) from combat activities like fire and fire charges. Passive heating is primarily sourced from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
+There are essentially two ways of getting warm in Scorchful: [passive heating](#passive-heating) from the environment, and [active heating](#other-heat-and-cooling-sources) from combat activities like fire and fire charges. Passive heating is primarily sourced from the Sun in the Overworld, and from Block Light and the Lava Ocean in The Nether. 
 
 As you get hotter, you will face negative [effects](#temperature-effects) such as slowness, mining fatigue, hunger, and eventually overheating damage.  
 
