@@ -58,7 +58,7 @@ While this mod is designed to be as compatible as possible with other mods, it i
 
 Most other temperature mods do not work with Scorchful's temperature system and likely never will. Running Scorchful with these mods is redundant as they also add their own temperature system in addition to Scorchful. These mods may technically run together, however if you want to have a cold temperature system with Scorchful I would recommend using [Frostiful](https://modrinth.com/mod/frostiful) instead, as Scorchful was made to work together with Frostiful.
 
-All of the following temperature mods should not be used with Scorchful (note that list is not exhaustive, these are just the ones I've heard of):
+All of the following temperature mods should not be used with Scorchful (note that this list is not exhaustive, these are just the ones I've heard of):
 * PyroFrost
 * EnvironmentZ
 * Thermite
