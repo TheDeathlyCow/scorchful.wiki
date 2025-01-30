@@ -7,7 +7,7 @@ Scorchful adds a few new temperature effect types. These are further variants of
 
 ## Sound
 
-Plays a sound event.
+Plays a sound event on an interval.
 
 ### Config JSON format
 
@@ -24,7 +24,7 @@ If the `type` is `scorchful:sound`, the `config` has the following format:
 
 ## Change Temperature
 
-Changes the entity's temperature.
+Changes the entity's temperature on an interval.
 
 ### Config JSON format
 
