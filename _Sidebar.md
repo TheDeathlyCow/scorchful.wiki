@@ -36,5 +36,5 @@
 * [Config file](./Config-File)
 * [Datapack Tags](./Tags)
 * [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki)
-* [Sound Temperature Effect](./Sound-Temperature-Effect)
+* [Custom Temperature Effects](./Custom-Temperature-Effects)
 * [Mod Integrations](./Mod-Integrations.md)
