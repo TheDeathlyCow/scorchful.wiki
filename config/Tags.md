@@ -70,5 +70,5 @@ Location: `data/scorchful/tags/worldgen/biome`.
 | `scorchful:has_regular_sand_storms`               | Which biomes should have regular Sandstorms                                              | All Desert-like biomes                                                              |
 | `scorchful:humid_biomes`                          | Which biomes are 'humid' in the temperature system                                       | See [the Temperature System page](./Temperature-System#Cooling) for details         |
 | Seasonal Temperature tags                         | Which tags are used to define warm and scorching biomes, depending on the current season | See [Overworld Temperature System page](./Temperature-System#Overworld) for details |
-
+| `scorchful:temperature/is_never_warm`             | Which biomes are never warm, regardless of season                                        | Stony Peaks and End biomes                                                          |
 
