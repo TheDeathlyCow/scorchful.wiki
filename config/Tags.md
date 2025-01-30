@@ -47,13 +47,14 @@ Location: `data/(scorchful|thermoo)/tags/entity_type`.
 
 Location: `data/scorchful/tags/item`.
 
-| Tag ID                            | Description                                                                                        | Default values (summarized)                                                                            |
-| --------------------------------- | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| Water based tags                  | Determines how much water to give (or take) from the player when they consume certain food/drink   | See the [temperature system page](./Temperature-System#Sweating) for a better explanation and summary. |
-| `scorchful:is_sun_protecting_hat` | Items that, when worn in the Head slot, provide a shade effect similar to the [Sun Hat](./Sun-Hat) | Sun Hat                                                                                                |
-| `scorchful:sand_piles`            | The sand pile items                                                                                | Sand Pile, Red Sand Pile                                                                               |
-| `scorchful:turtle_armor`          | The turtle armor set                                                                               | All Turtle Armour items, including the vanilla Turtle Helmet                                           |
-| `scorchful:is_cooling_food`       | Directly applies cooling to players when consumed                                                  | Ice creams from Let's Do Beachparty, and Icicles from Immersive Weathering                             |
+| Tag ID                               | Description                                                                                        | Default values (summarized)                                                                            |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| Water based tags                     | Determines how much water to give (or take) from the player when they consume certain food/drink   | See the [temperature system page](./Temperature-System#Sweating) for a better explanation and summary. |
+| `scorchful:is_sun_protecting_hat`    | Items that, when worn in the Head slot, provide a shade effect similar to the [Sun Hat](./Sun-Hat) | Sun Hat                                                                                                |
+| `scorchful:sand_piles`               | The sand pile items                                                                                | Sand Pile, Red Sand Pile                                                                               |
+| `scorchful:turtle_armor`             | The turtle armor set                                                                               | All Turtle Armour items, including the vanilla Turtle Helmet                                           |
+| `scorchful:is_cooling_food`          | Directly applies cooling to players when consumed                                                  | Ice creams from Let's Do Beachparty, and Icicles from Immersive Weathering                             |
+| `scorchful:blocks_rain_when_holding` | Blocks soaking effects from rain when held in main or off hand                                     | Umbrella items from Origins: Umbrellas and Artifacts                                                   |
 
 # Biome Tags
 
