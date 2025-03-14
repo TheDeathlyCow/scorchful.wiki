@@ -1,3 +1,5 @@
+> [!WARNING]
+> This page has moved to https://scorchful.thedeathlycow.com/tags/
 
 This page describes the various datapack tags used by Scorchful. It includes both new tags added by Scorchful, and tags from Thermoo that Scorchful appends to.
 
