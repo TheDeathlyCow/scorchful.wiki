@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Scorchful:Temperature_System
+
 > [!TIP]
 > **TL;DR**: You get hot from being outside during the day in the Overworld and from being close to the Lava Ocean in The Nether. Swimming in water and drinking water to sweat is how you cool down.
 
