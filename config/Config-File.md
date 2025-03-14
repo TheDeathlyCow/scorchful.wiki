@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page has moved to https://scorchful.thedeathlycow.com/config/
+
 The Scorchful Config file is a bit of a beast, but this guide will help walk you through what each of the options do. Items marked with :star: are the "important" options that are fairly straightforward and are the ones you most likely will be wanting to adjust.
 
 
