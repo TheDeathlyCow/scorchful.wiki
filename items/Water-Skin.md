@@ -1,3 +1,5 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Scorchful:Water_Skin
 
 The Water Skin is a "stackable" drink that can be refilled.
 
