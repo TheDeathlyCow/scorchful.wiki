@@ -1,3 +1,5 @@
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Scorchful:Turtle_Armor
 
 Scorchful expands the Turtle armor type in vanilla from just a helmet to a full set of armor that provides Heat Resistance.
 
