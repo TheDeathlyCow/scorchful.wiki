@@ -37,9 +37,6 @@
 
 # ⚙️ For Mod Pack makers and developers
 
-> [!WARNING]
-> This section has moved to https://scorchful.thedeathlycow.com/
-
 * [Config file](./Config-File)
 * [Datapack Tags](./Tags)
 * [Temperature Effects](https://github.com/TheDeathlyCow/thermoo/wiki): Note this is documentation for Thermoo temperature effects, which Scorchful uses. For the effects that are actually in Scorchful see [Temperature System](./Temperature-System#temperature-effects).
