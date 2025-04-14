@@ -1,5 +1,5 @@
 > [!WARNING]
-> This page has moved to https://scorchful.thedeathlycow.com/temperature_effect_types/
+> This page has moved to https://modded.wiki/w/Scorchful:Temperature_Effect_Types
 
 Scorchful adds a few new temperature effect types. These are further variants of the temperature effect types provided by Thermoo. Consider this page an extension of the Thermoo page for temperature effects, which you can find the full version of here: https://github.com/TheDeathlyCow/thermoo/wiki/Temperature-Effects-(Mods-and-Datapacks)
 
