@@ -1,5 +1,5 @@
 > [!NOTE]
-> This wiki is currently in the process of being migrated to a new host. You can find the new wiki at: https://modded.wiki/w/Mod:Frostiful
+> This wiki is currently in the process of being migrated to a new host. You can find the new wiki at: https://modded.wiki/w/Mod:Scorchful
 
 > [!NOTE]
 > This wiki reflects the content of Scorchful as of the latest 1.21.1 release. Some content shown here may not appear in game if you are on an older version (such as 1.20.1). There are NO PLANS to backport any features to 1.20.1. 
