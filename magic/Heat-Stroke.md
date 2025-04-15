@@ -1,4 +1,5 @@
-
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Scorchful:Heat_Stroke
 
 Heat Stroke is a new status effect that affects players when they have a very high [temperature](./Temperature-System).
 
