@@ -1,4 +1,4 @@
-> [!NOTE]
+> [!WARNING]
 > This wiki is currently in the process of being migrated to a new host. You can find the new wiki at: https://modded.wiki/w/Mod:Scorchful
 
 > [!NOTE]
