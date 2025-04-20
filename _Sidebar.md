@@ -1,3 +1,6 @@
+> [!CAUTION]
+> [Use the New Wiki](https://modded.wiki/w/Mod:Scorchful)
+
 ## 🏠 Home 
 
 * [Home](./Home)
