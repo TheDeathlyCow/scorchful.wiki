@@ -1,4 +1,5 @@
-
+> [!WARNING]
+> This page has been moved to https://modded.wiki/w/Scorchful:Fear
 
 Fear is a status effect that can be used to control the minds of mobs and players.
 
